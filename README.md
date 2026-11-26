@@ -1,16 +1,20 @@
-## Hi there 👋
+# Professional GitHub Account
 
-<!--
-**AnaAtWork/AnaAtWork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This account was used for commercial software development at Swoop Funding between May 2022 and August 2026.
 
-Here are some ideas to get you started:
+It contains historical contribution activity from over four years of professional software engineering, including frontend and backend development, production microservices, international integrations and AI-powered engineering tooling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contribution History
+
+Following my departure from Swoop Funding and the transition away from my corporate email and organisation access, some historical contribution data was lost from my public contribution graph.
+
+The visible contribution count represents less than half of my actual contributions during this period and is therefore not a complete representation of my commercial development activity.
+
+All proprietary source code and commercial repositories remain private and confidential.
+
+## Personal Development
+
+For personal projects and ongoing development, visit my main GitHub profile:
+
+- [Personal GitHub — AnaTheDeveloper](https://github.com/AnaTheDeveloper)
+- [LinkedIn](https://www.linkedin.com/in/ana-edwards/)
